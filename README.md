@@ -1,5 +1,13 @@
 # PureAudio Music Player for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://github.com/symphy/pureaudio-mediaportal-plugin
+- Original author(s): Sieds Tilstra (Symphy)
+- Licence: GNU GPL (as stated in NOTICE.md).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Unofficial MediaPortal 1.39 port of **PureAudio Music Player** (source 0.2.9,
 package version 0.2.9.999) by Sieds Tilstra / Team MediaPortal.
 
